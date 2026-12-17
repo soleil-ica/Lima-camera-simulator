@@ -56,14 +56,7 @@ class LIBSIMULATOR_API DetInfoCtrlObj : public HwDetInfoCtrlObj
 					HwMaxImageSizeCallback& cb);
 
  private:
-	class MaxImageSizeCallbackGen: public HwMaxImageSizeCallbackGen
-	{
-	protected:
-		virtual void setMaxImageSizeCallbackActive(bool cb_active);
-	};
-
 	Camera& 		m_simu;
-	MaxImageSizeCallbackGen m_mis_cb_gen;
 };
 }
 }

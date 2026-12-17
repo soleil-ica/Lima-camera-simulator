@@ -90,17 +90,11 @@ void DetInfoCtrlObj::getDetectorModel(string& det_model)
 void DetInfoCtrlObj::registerMaxImageSizeCallback(
 						HwMaxImageSizeCallback& cb)
 {
-	m_mis_cb_gen.registerMaxImageSizeCallback(cb);
+	m_simu.getFrameBuilder()->registerMaxImageSizeCallback(cb);
 }
 
 void DetInfoCtrlObj::unregisterMaxImageSizeCallback(
 						HwMaxImageSizeCallback& cb)
 {
-	m_mis_cb_gen.unregisterMaxImageSizeCallback(cb);
-}
-
-
-void DetInfoCtrlObj::
-     MaxImageSizeCallbackGen::setMaxImageSizeCallbackActive(bool cb_active)
-{
+	m_simu.getFrameBuilder()->unregisterMaxImageSizeCallback(cb);
 }
