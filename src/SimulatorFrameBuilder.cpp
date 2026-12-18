@@ -27,11 +27,11 @@
  * @date 03/06/2009
  *******************************************************************/
 
-#include <ctime>
-#include <algorithm>
-#ifdef WIN32
+#ifdef _WIN32
 #define _USE_MATH_DEFINES
 #endif
+#include <ctime>
+#include <algorithm>
 #include <cmath>
 #include <climits>
 #include <limits>
